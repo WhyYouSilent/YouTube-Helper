@@ -9,7 +9,11 @@
 
 Плеер, инструменты просмотра и локальная медиастудия в одном расширении. Семь оформлений, компактные кнопки непосредственно под видео и быстрый доступ по `Alt+M`.
 
-> **4.4.2 готовится к публикации.** Установщик пока не загружен. Проверяем финальную сборку; ссылка появится в разделе Releases.
+<div align="center">
+
+[**Скачать YouTube Helper 4.4.2**](https://github.com/WhyYouSilent/YouTube-Helper/releases/latest) · [Что нового](https://github.com/WhyYouSilent/YouTube-Helper/releases/tag/v4.4.2) · [Telegram](https://t.me/silentnotfound)
+
+</div>
 
 ## Возможности
 
@@ -22,9 +26,25 @@
 
 Кнопки под видео настраиваются отдельно: можно выбрать функции, изменить их порядок, размер, видимость и подписи. На новой установке используется зимняя тема **Frozen Diamond**; доступны также Pixel Night, Sakura, AMOLED, Matcha, Sunset и Custom.
 
+## Как это выглядит
+
+**Установщик** · реальный интерфейс WinForms, демонстрационный экран с примером пути и свободного места.
+
+![Установщик YouTube Helper](./installer.png)
+
+**Studio** · демонстрационные экраны из проверок 4.4.1 (сохранённая компоновка). Локальный открытый видеоматериал NASA / Sophia Roberts & Scott Wiessinger. [Источник](https://science.nasa.gov/svs/the-roman-space-telescope-just-before-integration-beauty-shots/).
+
+![Studio: монтаж](./studio.png)
+
+<details><summary>Сравнение до и после</summary>
+
+![Studio: сравнение](./studio-compare.png)
+
+</details>
+
 ## Установка
 
-1. После публикации откройте [Releases](https://github.com/WhyYouSilent/YouTube-Helper/releases) и скачайте `YouTube-Helper-4.4.2.exe` из Assets.
+1. Откройте [Releases](https://github.com/WhyYouSilent/YouTube-Helper/releases/latest) и скачайте `YouTube-Helper-4.4.2.exe` из Assets.
 2. Запустите установщик, выберите папку и дождитесь установки Helper. Интернет необходим: зависимости загружаются автоматически, их контрольные суммы проверяются. Отдельно устанавливать Python и FFmpeg вручную не нужно.
 3. В Chrome откройте `chrome://extensions`; в Opera GX откройте управление расширениями через меню браузера. Включите режим разработчика и один раз выберите **Загрузить распакованное расширение**, указав папку `Extension` в выбранном установщиком расположении. Полная совместимость Opera GX пока не подтверждена.
 4. Обновите открытую страницу YouTube. Панель открывается по `Alt+M` или нажатию на иконку.
@@ -32,6 +52,8 @@
 Установщик не подписан цифровой подписью. Windows может предупредить о неизвестном издателе. Скачивайте файл только из этого раздела и сверяйте SHA-256 с опубликованным `SHA256SUMS.txt`; не запускайте файл, если сумма не совпадает. Это не установка из Chrome Web Store и не обход политики браузера.
 
 ## Обновление
+
+Встроенная проверка обновлений автоматически проверяет официальный GitHub и показывает кнопку «Обновить», если опубликована более новая стабильная версия. Кнопка открывает страницу релиза, а не запускает установку без участия пользователя. Переход на следующую реальную версию проверим после её публикации.
 
 Сделайте резервную копию настроек и текущей папки расширения. Запустите установщик новой версии. Если браузер уже использует ту же папку `Extension`, нажмите «Обновить» на странице расширений, затем перезагрузите YouTube. Не удаляйте рабочее расширение ради обновления и не загружайте две копии с одинаковым ID.
 
@@ -45,6 +67,6 @@
 
 ## Сторонние сервисы
 
-[**SponsorBlock**](https://sponsor.ajay.app/) — данные [CC BY-NC-SA 4.0](https://github.com/ajayyy/SponsorBlock/wiki/Database-and-API-License), личное некоммерческое использование. [**Return YouTube Dislike**](https://github.com/Anarios/return-youtube-dislike#api-documentation) — оценка дизлайков. Локальный Helper использует Python, FFmpeg/FFprobe, Node.js, yt-dlp и ShazamIO; уведомления и сведения о приватности входят в установочный комплект. YouTube Helper — независимый проект, не официальный продукт этих сервисов.
+[**SponsorBlock**](https://sponsor.ajay.app/) — данные [CC BY-NC-SA 4.0](https://github.com/ajayyy/SponsorBlock/wiki/Database-and-API-License), личное некоммерческое использование. [**Return YouTube Dislike**](https://github.com/Anarios/return-youtube-dislike#api-documentation) — оценка дизлайков. Локальный Helper использует CPython 3.14.11 x64, FFmpeg/FFprobe, Node.js, yt-dlp и ShazamIO; уведомления и сведения о приватности входят в установочный комплект. YouTube Helper — независимый проект, не официальный продукт этих сервисов.
 
 **by WhyYouSilent** · [Сообщить о проблеме](https://github.com/WhyYouSilent/YouTube-Helper/issues)
