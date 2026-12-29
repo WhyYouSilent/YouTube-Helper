@@ -3,7 +3,7 @@
   <img src="./cat.png" width="64" alt="">
   <h1>YouTube Helper</h1>
   <p>Моё расширение для YouTube — чтобы всё нужное было под рукой.</p>
-  <p><a href="https://github.com/WhyYouSilent/YouTube-Helper/releases/latest"><b>⬇ Скачать 4.4.2</b></a> · Windows x64 · <a href="https://t.me/silentnotfound">Telegram</a></p>
+  <p><a href="https://github.com/WhyYouSilent/YouTube-Helper/releases/latest"><b>⬇ Скачать последнюю версию</b></a> · Windows x64 · <a href="https://t.me/silentnotfound">Telegram</a></p>
 </div>
 
 ## Что я добавил
@@ -25,11 +25,11 @@
 
 ## Установка
 
-1. Скачай `YouTube-Helper-4.4.2.exe` из [Releases](https://github.com/WhyYouSilent/YouTube-Helper/releases/latest) и запусти установщик.
+1. Скачай `YouTube-Helper-*.exe` из [Releases](https://github.com/WhyYouSilent/YouTube-Helper/releases/latest) и запусти установщик.
 2. Выбери папку. Helper и зависимости подготовятся автоматически (нужен интернет).
 3. Включи режим разработчика браузера и один раз загрузи папку `Extension`. На YouTube нажми `Alt+M`.
 
-> Расширение само предложит обновиться, когда выйдет новая версия. Кнопка открывает релиз GitHub; запусти новый EXE в ту же папку и обнови расширение. Переход на следующую версию проверю с выходом 4.4.3.
+> Расширение само предложит обновиться, когда выйдет новая версия. Кнопка открывает релиз GitHub; запусти новый EXE в ту же папку и обнови расширение. Первый переход 4.4.2 → 4.4.3 сейчас проверяется.
 
 <details>
 <summary>Совместимость, безопасность и сторонние сервисы</summary>
