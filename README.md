@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="./project-header.png" width="100%" alt="YouTube Helper — by WhyYouSilent">
-  <p><b>Моё расширение для YouTube — чтобы всё нужное было под рукой.</b></p>
+  <img src="./project-compact.png" width="100%" alt="YouTube Helper — расширение для YouTube">
+  <p>Всё нужное для просмотра и работы с видео — под рукой.</p>
   <p><a href="https://github.com/WhyYouSilent/YouTube-Helper/releases/latest"><img src="./download-button.png" width="238" alt="Скачать последнюю версию"></a></p>
   <p>Windows 10/11 x64 · <a href="https://github.com/WhyYouSilent/YouTube-Helper/releases">Все релизы</a> · <a href="https://t.me/silentnotfound">Telegram</a></p>
 </div>
